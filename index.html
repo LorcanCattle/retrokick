@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>RetroKick | Retro Football Jerseys</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+  <style>
+    body,h1,h2,h3,h4,h5 {font-family:"Poppins", sans-serif}
+    body {font-size:16px;}
+    .w3-half img{margin-bottom:-6px;margin-top:16px;opacity:0.9;cursor:pointer}
+    .w3-half img:hover{opacity:1}
+    .price{font-weight:700}
+  </style>
+</head>
+<body>
+
+<!-- Sidebar/menu -->
+<nav class="w3-sidebar w3-dark-grey w3-collapse w3-top w3-large w3-padding" style="z-index:3;width:300px;font-weight:bold;" id="mySidebar"><br>
+  <a href="javascript:void(0)" onclick="w3_close()" class="w3-button w3-hide-large w3-display-topleft" style="width:100%;font-size:22px">Close Menu</a>
+
+  <div class="w3-container">
+    <h3 class="w3-padding-64"><b>RetroKick<br>Jerseys</b></h3>
+  </div>
+
+  <div class="w3-bar-block">
+    <a href="index.html" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Home</a>
+    <a href="#featured" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Featured Jerseys</a>
+    <a href="#how" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">How it works</a>
+    <a href="about.html" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">About Us</a>
+    <a href="contact.html" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Contact Us</a>
+  </div>
+</nav>
+
+<!-- Top menu on small screens -->
+<header class="w3-container w3-top w3-hide-large w3-dark-grey w3-xlarge w3-padding">
+  <a href="javascript:void(0)" class="w3-button w3-dark-grey w3-margin-right" onclick="w3_open()">☰</a>
+  <span>RetroKick Jerseys</span>
+</header>
+
+<!-- Overlay effect when opening sidebar on small screens -->
+<div class="w3-overlay w3-hide-large" onclick="w3_close()" style="cursor:pointer" title="close side menu" id="myOverlay"></div>
+
+<!-- PAGE CONTENT -->
+<div class="w3-main" style="margin-left:340px;margin-right:40px">
+
+  <!-- Hero -->
+  <div class="w3-container" style="margin-top:80px" id="top">
+    <h1 class="w3-jumbo"><b>Retro Football Jerseys</b></h1>
+    <h1 class="w3-xxxlarge w3-text-dark-grey"><b>Authentic • Cleaned • Limited stock</b></h1>
+    <hr style="width:50px;border:5px solid #616161" class="w3-round">
+    <p>
+      RetroKick sells verified classic football shirts from the 90s and 2000s. Each product has a separate page with full details and costings.
+    </p>
+  </div>
+
+  <!-- Featured Jerseys (image grid + links to product pages) -->
+  <div class="w3-container" id="featured" style="margin-top:50px">
+    <h1 class="w3-xxxlarge w3-text-dark-grey"><b>Featured Jerseys</b></h1>
+    <hr style="width:50px;border:5px solid #616161" class="w3-round">
+    <p>Click any jersey to open the product page.</p>
+  </div>
+
+  <div class="w3-row-padding">
+    <div class="w3-half">
+      <a href="jersey-brazil-2002.html">
+  <img src="images/brazil2002.jpg" style="width:100%" alt="Brazil 2002 Home Shirt — €149">
+  </a>
+     <a href="jersey-man-utd-1999.html">
+  <img src="images/manutd1999.jpg" style="width:100%" alt="Man United 1999 Home Shirt — €139">
+  </a>
+     <a href="jersey-ac-milan-2007.html">
+  <img src="images/acmilan2007.jpg" style="width:100%" alt="AC Milan 2007 Home Shirt — €129">
+  </a>
+    </div>
+
+    <div class="w3-half">
+      <img src="images/collection1.jpg" style="width:100%" onclick="onClick(this)" alt="Curated classics">
+      <img src="images/collection2.jpg" style="width:100%" onclick="onClick(this)" alt="Verified authenticity">
+      <img src="images/collection3.jpg" style="width:100%" onclick="onClick(this)" alt="Ready to wear">
+    </div>
+  </div>
+
+  <!-- Modal for full size images on click (kept from your template) -->
+  <div id="modal01" class="w3-modal w3-black" style="padding-top:0" onclick="this.style.display='none'">
+    <span class="w3-button w3-black w3-xxlarge w3-display-topright">×</span>
+    <div class="w3-modal-content w3-animate-zoom w3-center w3-transparent w3-padding-64">
+      <img id="img01" class="w3-image">
+      <p id="caption"></p>
+    </div>
+  </div>
+
+  <!-- How it works -->
+  <div class="w3-container" id="how" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-dark-grey"><b>How it works</b></h1>
+    <hr style="width:50px;border:5px solid #616161" class="w3-round">
+
+    <div class="w3-row-padding">
+      <div class="w3-third">
+        <div class="w3-white w3-padding w3-round-large w3-card">
+          <h3>1) Source</h3>
+          <p>We buy from vetted suppliers and collector networks — no “mystery bundles”.</p>
+        </div>
+      </div>
+      <div class="w3-third">
+        <div class="w3-white w3-padding w3-round-large w3-card">
+          <h3>2) Authenticate & grade</h3>
+          <p>We check labels, stitching, fabric, sponsor print, and era-specific details.</p>
+        </div>
+      </div>
+      <div class="w3-third">
+        <div class="w3-white w3-padding w3-round-large w3-card">
+          <h3>3) Ship</h3>
+          <p>Tracked shipping in Ireland. EU and international shipping available.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="w3-light-grey w3-container w3-padding-32" style="margin-top:75px;padding-right:58px">
+    <p class="w3-right">RetroKick © 2026</p>
+  </div>
+
+</div>
+
+<script>
+function w3_open() {
+  document.getElementById("mySidebar").style.display = "block";
+  document.getElementById("myOverlay").style.display = "block";
+}
+
+function w3_close() {
+  document.getElementById("mySidebar").style.display = "none";
+  document.getElementById("myOverlay").style.display = "none";
+}
+
+function onClick(element) {
+  document.getElementById("img01").src = element.src;
+  document.getElementById("modal01").style.display = "block";
+  document.getElementById("caption").innerHTML = element.alt;
+}
+</script>
+
+</body>
+</html>
